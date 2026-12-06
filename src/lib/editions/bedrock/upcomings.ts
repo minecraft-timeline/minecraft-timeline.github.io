@@ -39,5 +39,17 @@ export const upcomings: NaiveVersion[] = [
       { text: "Off-hand slot visible on the HUD" },
       { text: "Shields are activated by using them instead of sneaking" }
     ]
+  },
+    {
+    title: "The Sift",
+    type: "drop",
+    icon: "/java/version_the_sift.png",
+    funFact: "Did you know? The Sift will be the first dimension added since 2011.\n\nWe saw our first preview of The Sift in \"Minecraft Dungeons II\", which released on September 29, 2026",
+    learnmore: "@The_Sift",
+    mainFeatures: [
+      { text: "New dimension: The Sift"},
+      { text: "New mobs"},
+      { text: "New blocks"},
+    ]
   }
 ] as const;
