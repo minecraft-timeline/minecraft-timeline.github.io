@@ -228,5 +228,28 @@ export const drops: Version[] = [
       { text: "New Map textures and abandoned camp maps" },
       { text: "Stews can be crafted with any two mushrooms" }
     ]
+  },
+
+  {
+    title: "Deep Freeze",
+    subtitle: "26.70",
+    description: "Ice Caves & Frostbites",
+    date: "2026-12-08",
+    type: "drop",
+    icon: "/bedrock/version_26_70.png",
+    funFact: "Did you know? The name of this drop was revealed during MC Championship: Absolute Zero on November 15, 2026.",
+    learnMore: "@Bedrock_Edition_26.70",
+    mainFeatures: [
+      { text: "Ice Caves" },
+      { text: "Frostbites, Ice Balls and the Freezing effect" },
+      { text: "Icicles, Ice Crystals and Brittle Ice" },
+      { text: "Brick sets for Packed Ice, Snow and Calcite" },
+      { text: "Jukebox playlists" }
+    ],
+    minorFeatures: [
+      { text: "Cold Sulfur Cubes made with Blue Ice" },
+      { text: "Music Disc \"Flurry\"" },
+      { text: "Potions and Arrows of Freezing" }
+    ]
   }
 ] as const;

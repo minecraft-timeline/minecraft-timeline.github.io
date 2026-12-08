@@ -2,28 +2,6 @@ import type { NaiveVersion } from "..";
 
 export const upcomings: NaiveVersion[] = [
   {
-    title: "Deep Freeze",
-    subtitle: "26.4",
-    description: "Ice Caves & Frostbites",
-    possibleDate: "Q4 2026",
-    type: "drop",
-    icon: "/java/version_26_4.png",
-    funFact: "Did you know? The name of this drop was revealed during MC Championship: Absolute Zero on November 15, 2026.",
-    learnMore: "@Java_Edition_26.4",
-    mainFeatures: [
-      { text: "Ice Caves" },
-      { text: "Frostbites, Ice Balls and the Freezing effect" },
-      { text: "Icicles, Ice Crystals and Brittle Ice" },
-      { text: "Brick sets for Packed Ice, Snow and Calcite" },
-      { text: "Jukebox playlists" }
-    ],
-    minorFeatures: [
-      { text: "Cold Sulfur Cubes made with Blue Ice" },
-      { text: "Music Disc \"Flurry\"" },
-      { text: "Potions and Arrows of Freezing" }
-    ]
-  },
-  {
     title: "First Drop 2027",
     subtitle: "27.1",
     possibleDate: "Q1 2027",
